@@ -1,5 +1,4 @@
 {
-  "code_version": "nk-dib-v2.1-resumable-phash-augmented-release",
   "classes": [
     "Animal",
     "Border",
@@ -20,8 +19,6 @@
   "group_method": "64-bit pHash, connected components",
   "phash_threshold": 5,
   "exact_duplicates": "remove redundant same-class copies; exclude cross-class conflict groups",
-  "offline_copies_per_original": 5,
-  "jpeg_quality": 95,
   "scipy": "1.16.3",
   "folds": 5,
   "inner_val_fraction": 0.15,
@@ -57,7 +54,7 @@
   "patience": 5,
   "lr": 0.0001,
   "weight_decay": 0.0001,
-  "min_lr": 1e-06,
+  "min_lr": 0.000001,
   "optimizer": "AdamW",
   "scheduler": "CosineAnnealingLR",
   "loss": "inverse-frequency weighted cross-entropy",
@@ -66,5 +63,5 @@
   "torch": "2.11.0+cu130",
   "torchvision": "0.26.0+cu130",
   "sklearn": "1.6.1",
-  "fingerprint": "4735b6b79e206017ce2f12e2fc85169f7d06f2118c53d8b16f909012a0ac9a85"
+  "recorded_benchmark_fingerprint": "4735b6b79e206017ce2f12e2fc85169f7d06f2118c53d8b16f909012a0ac9a85"
 }
