@@ -15,7 +15,7 @@ NakshiKanthaDB is a collection of photographs of seven categories of Bangladeshi
 | Paisley | 94 |
 | Total | **1338** |
 
-Individual motifs were photographed and manually cropped. Of 1,343 readable corrected images, three redundant exact duplicates and two conflicting-label exact copies were excluded. The retained photographs form 1,331 perceptual-hash similarity groups. The planned Mendeley Data release contains 1,338 cleaned original images and 1,338 deterministic 384 × 384 preprocessed copies. Preprocessed copies are derivatives, not additional observations. Offline augmented image archives and their mapping are not part of the public release and were not used in the reported benchmark.
+Individual motifs were photographed and manually cropped. Of 1,343 readable corrected images, three redundant exact duplicates and two conflicting-label exact copies were excluded. The retained photographs form 1,331 perceptual-hash similarity groups. The planned Mendeley Data release contains 1,338 cleaned original images and 1,338 deterministic 384 × 384 preprocessed copies. Preprocessed copies are derivatives, not additional observations.
 
 The original input used in Kaggle is `tafhimulazwad/nakshikanthafinalised`. Use the same dataset version as the completed benchmark. Access and redistribution permissions must be confirmed. A permanent dataset archive URL/DOI should be added after publication. Large image collections and model checkpoints are not included here.
 
@@ -45,7 +45,7 @@ From the repository root, install pandas, NumPy and scikit-learn, then run `pyth
 ## Reproduce on Kaggle
 
 1. Import `notebooks/Benchmark_Training.ipynb` into Kaggle Code and attach the original input dataset above, using the original version.
-2. Select GPU T4 and enable internet for pretrained weights. Keep default protocol settings, including seed 42. Offline export is disabled by default. If folder auto-detection fails, set `DATA_ROOT` to the actual corrected input root.
+2. Select GPU T4 and enable internet for pretrained weights. Keep default protocol settings, including seed 42. If folder auto-detection fails, set `DATA_ROOT` to the actual corrected input root.
 3. Save & Run All. The notebook audits images, computes hashes and groups, reconstructs partitions and trains all four models. Compare the generated protocol fingerprint and per-image partition assignments with the supplied files before interpreting results. The notebook recreates the splits rather than directly loading the CSVs.
 4. If the safe session cutoff is reached, attach the previous successful notebook output in a new session and rerun the same notebook. Keep software and dataset unchanged. The saved continuation archive restores matching progress.
 5. Download `NakshiKanthaDB_Paper_Results.zip` from the completed run. To recover the 1,338 exact retained original files and deterministic 384-pixel copies without training, run `notebooks/Dataset_Preprocessing.ipynb` with the original input dataset; GPU is not required.
@@ -66,10 +66,6 @@ Recorded environment: PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, scikit-lea
 - `verify_results.py`: checks split integrity and recomputes the published metrics from held-out predictions.
 
 Protocol fingerprint: `4735b6b79e206017ce2f12e2fc85169f7d06f2118c53d8b16f909012a0ac9a85`.
-
-## Augmentation and public release
-
-The benchmark uses online random augmentation exclusively during training. The public notebook defaults to `EXPORT_AUGMENTED = False`, leaving the training transforms unchanged. A legacy optional offline-export implementation and the historical offline-export settings in `methodology/protocol.json` are retained for provenance; these are not a description of the released dataset. The protocol fingerprint and recorded metrics are unchanged. No offline augmented image collection or mapping is included. No example-image figures or raw images are included here.
 
 ## Limitations
 
