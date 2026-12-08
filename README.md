@@ -54,14 +54,14 @@ Recorded environment: PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, scikit-lea
 
 ## Repository guide
 
-- `notebooks/`: original benchmark code and cleaned image exporter.
+- `notebooks/`: public benchmark code and cleaned image exporter, with saved outputs from the original successful Kaggle runs. The benchmark notebook retains the original training logs, tables, numerical figures and confusion matrix for unchanged cells; revised configuration and packaging cells are unexecuted. The export notebook retains the successful file-verification and export logs.
 - `metadata/Metadata.csv`: original supplied cleaned metadata, including filenames, image IDs, relative paths, class labels, dimensions, aspect ratios, SHA-256, pHash and group information. All 1,338 records match the archived benchmark manifest on shared fields.
 - `splits/`: original train/validation/test assignments reconstructed from the frozen manifest and verified against the complete original protocol fingerprint and recorded test predictions. These are not byte-for-byte copies of the original full CSV exports.
 - `methodology/`: recorded settings and fold summary.
 - `quality_checks/`: duplicate exclusions and pHash group analysis.
 - `statistics/`: original dataset characterization.
 - `results/`: recorded metrics and held-out predictions.
-- `results/fold_results.csv`: all 20 run-level metrics, selected epochs, best validation macro F1, epoch counts and elapsed times. Full per-epoch histories are not included in this compact repository.
+- `results/fold_results.csv`: all 20 run-level metrics, selected epochs, best validation macro F1, epoch counts and elapsed times. Per-epoch console logs are visible in the benchmark notebook; separate per-epoch history CSVs are not included.
 - `figures/`: compact charts regenerated from the recorded CSV results (not copies of the archived publication PNGs).
 - `verify_results.py`: checks split integrity and recomputes the published metrics from held-out predictions.
 
