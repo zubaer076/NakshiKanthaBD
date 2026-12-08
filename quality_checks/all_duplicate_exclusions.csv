@@ -1,0 +1,6 @@
+relative_path,filename,class,width,height,aspect_ratio,sha256,phash,retained_relative_path,reason
+Animal/A164.jpg,A164.jpg,Animal,1930,1020,1.892156862745098,c92fc4efb3a044e41545cda6b9bf68baf33262ecdbe25ca16bb3019a55a1d1aa,e5934661d837ba83,Animal/A100.jpg,same_class_exact_duplicate
+Animal/A97.jpg,A97.jpg,Animal,2119,1335,1.5872659176029962,e41da634f6c6ebc374e8f6eb7b8b8c4902c0a65205d8683261ed5aba7636b7d0,aec698e8723dc552,Animal/A162.jpg,same_class_exact_duplicate
+Animal/A99.jpg,A99.jpg,Animal,3289,2015,1.632258064516129,bbfd2fc54f7902f41f62698382941c3d7842dbd6f6ca1424820d2ba93c3d0964,d0b428c17b3f8e95,Animal/A126.jpg,same_class_exact_duplicate
+Animal/A83.jpg,A83.jpg,Animal,2102,1626,1.2927429274292743,b6ad3b5962725d003a27d3e2ccc721b7137d6cc5dbc7ba194b41c2971a1cc644,c1eb421539f23679,,conflicting_class_exact_duplicate
+Paisley_Reconditioned/Paisley/P20.jpg,P20.jpg,Paisley,2102,1626,1.2927429274292743,b6ad3b5962725d003a27d3e2ccc721b7137d6cc5dbc7ba194b41c2971a1cc644,c1eb421539f23679,,conflicting_class_exact_duplicate

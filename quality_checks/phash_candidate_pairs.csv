@@ -1,0 +1,8 @@
+image_a,image_b,class_a,class_b,hamming_distance,cross_class
+Animal/A159.jpg,Animal/A98.jpg,Animal,Animal,2,False
+Animal/A175.jpg,Animal/A231.jpg,Animal,Animal,2,False
+Animal/A215.jpg,Animal/A65.jpg,Animal,Animal,4,False
+Animal/A220.jpg,Animal/A227.jpg,Animal,Animal,4,False
+Floral_Reconditioned/Floral/F2.jpg,Floral_Reconditioned/Floral/F315.jpg,Floral,Floral,4,False
+Floral_Reconditioned/Floral/F5.jpg,Floral_Reconditioned/Floral/F6.jpg,Floral,Floral,4,False
+Geometric_Reconditioned/Geometric/G114.jpg,Geometric_Reconditioned/Geometric/G117.jpg,Geometric,Geometric,4,False

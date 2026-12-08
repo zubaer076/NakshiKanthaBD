@@ -1,0 +1,70 @@
+{
+  "code_version": "nk-dib-v2.1-resumable-phash-augmented-release",
+  "classes": [
+    "Animal",
+    "Border",
+    "Floral",
+    "Geometric",
+    "Human_Object",
+    "Leaf",
+    "Paisley"
+  ],
+  "models": [
+    "ResNet50",
+    "EfficientNet-B0",
+    "ConvNeXt-Tiny",
+    "Swin-Tiny"
+  ],
+  "seed": 42,
+  "outer_split_seed": 42,
+  "group_method": "64-bit pHash, connected components",
+  "phash_threshold": 5,
+  "exact_duplicates": "remove redundant same-class copies; exclude cross-class conflict groups",
+  "offline_copies_per_original": 5,
+  "jpeg_quality": 95,
+  "scipy": "1.16.3",
+  "folds": 5,
+  "inner_val_fraction": 0.15,
+  "image_size": 384,
+  "fill": [
+    124,
+    116,
+    104
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "rotation": 15,
+  "flip_probability": 0.5,
+  "translation": 0.05,
+  "scale": [
+    0.9,
+    1.1
+  ],
+  "brightness": 0.15,
+  "contrast": 0.15,
+  "augmentation": "online, color then safe-fit affine, train only",
+  "pretrained_weights": "torchvision ImageNet-1K V1",
+  "batch_size": 16,
+  "epochs": 30,
+  "patience": 5,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "min_lr": 1e-06,
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "loss": "inverse-frequency weighted cross-entropy",
+  "checkpoint_metric": "validation_macro_f1",
+  "amp": true,
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "sklearn": "1.6.1",
+  "fingerprint": "4735b6b79e206017ce2f12e2fc85169f7d06f2118c53d8b16f909012a0ac9a85"
+}

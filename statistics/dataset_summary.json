@@ -1,0 +1,14 @@
+{
+  "discovered_count": 1343,
+  "readable_count": 1343,
+  "clean_count": 1338,
+  "unreadable_count": 0,
+  "excluded_exact_duplicates": 3,
+  "excluded_conflicting_exact_copies": 2,
+  "similarity_groups": 1331,
+  "multi_image_groups": 7,
+  "largest_group": 2,
+  "phash_candidate_pairs": 7,
+  "cross_class_pairs": 0,
+  "phash_threshold": 5
+}
