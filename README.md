@@ -34,7 +34,13 @@ The four ImageNet-1K V1 pretrained torchvision models are fine-tuned using 384 Ã
 
 Values are mean Â± sample standard deviation over five held-out folds. All 20 planned runs completed. ConvNeXt-Tiny has the highest observed mean macro F1; no statistically established superiority is claimed.
 
-![Pooled held-out confusion matrix](figures/best_model_confusion_matrix.png)
+![Pooled held-out confusion matrix](figures/best_model_confusion_matrix.svg)
+
+![Class distribution](figures/class_distribution.svg)
+
+## Verify the recorded results
+
+From the repository root, install pandas, NumPy and scikit-learn, then run `python verify_results.py`. No GPU or image files are needed for these checks.
 
 ## Reproduce on Kaggle
 
@@ -55,14 +61,15 @@ Recorded environment: PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, scikit-lea
 - `quality_checks/`: duplicate exclusions and pHash group analysis.
 - `statistics/`: original dataset characterization.
 - `results/`: recorded metrics and held-out predictions.
-- `training_logs/`: history, metrics and class weights for all 20 runs.
-- `figures/`: recorded publication figures.
+- `results/fold_results.csv`: all 20 run-level metrics, selected epochs, best validation macro F1, epoch counts and elapsed times. Full per-epoch histories are not included in this compact repository.
+- `figures/`: compact charts regenerated from the recorded CSV results (not copies of the archived publication PNGs).
+- `verify_results.py`: checks split integrity and recomputes the published metrics from held-out predictions.
 
 Protocol fingerprint: `4735b6b79e206017ce2f12e2fc85169f7d06f2118c53d8b16f909012a0ac9a85`.
 
 ## Augmentation and public release
 
-The benchmark uses online random augmentation exclusively during training. The public notebook defaults to `EXPORT_AUGMENTED = False`, leaving the training transforms unchanged. A legacy optional offline-export implementation and the historical offline-export settings in `methodology/protocol.json` are retained for provenance; these are not a description of the released dataset. The protocol fingerprint and recorded metrics are unchanged. No offline augmented image collection or mapping is included. The augmentation example figure illustrates training transformations, not a released augmented dataset.
+The benchmark uses online random augmentation exclusively during training. The public notebook defaults to `EXPORT_AUGMENTED = False`, leaving the training transforms unchanged. A legacy optional offline-export implementation and the historical offline-export settings in `methodology/protocol.json` are retained for provenance; these are not a description of the released dataset. The protocol fingerprint and recorded metrics are unchanged. No offline augmented image collection or mapping is included. No example-image figures or raw images are included here.
 
 ## Limitations
 
@@ -70,4 +77,4 @@ Class imbalance, particularly the small Leaf class, can affect performance. Perc
 
 ## Citation and rights
 
-Author names, article citation and dataset DOI must be supplied by the authors. No code or data license has been selected here. Public release of images (including sample-image figures) requires confirmation of publication and redistribution rights. Do not interpret this repository draft as a grant of reuse rights.
+Author names, article citation and dataset DOI must be supplied by the authors. No code or data license has been selected here. Public release of images requires confirmation of publication and redistribution rights. Do not interpret this repository draft as a grant of reuse rights.
