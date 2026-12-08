@@ -46,7 +46,7 @@ From the repository root, install pandas, NumPy and scikit-learn, then run `pyth
 
 1. Import `notebooks/Benchmark_Training.ipynb` into Kaggle Code and attach the original input dataset above, using the original version.
 2. Select GPU T4 and enable internet for pretrained weights. Keep default protocol settings, including seed 42. If folder auto-detection fails, set `DATA_ROOT` to the actual corrected input root.
-3. Save & Run All. The notebook audits images, computes hashes and groups, reconstructs partitions and trains all four models. Compare the generated training settings and per-image partition assignments with the supplied files before interpreting results. The notebook recreates the splits rather than directly loading the CSVs.
+3. Save & Run All. The notebook audits images, computes hashes and groups, reconstructs partitions and trains all four models. Compare the generated protocol fingerprint and per-image partition assignments with the supplied files before interpreting results. The notebook recreates the splits rather than directly loading the CSVs.
 4. If the safe session cutoff is reached, attach the previous successful notebook output in a new session and rerun the same notebook. Keep software and dataset unchanged. The saved continuation archive restores matching progress.
 5. Download `NakshiKanthaDB_Paper_Results.zip` from the completed run. To recover the 1,338 exact retained original files and deterministic 384-pixel copies without training, run `notebooks/Dataset_Preprocessing.ipynb` with the original input dataset; GPU is not required.
 
@@ -65,7 +65,7 @@ Recorded environment: PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, scikit-lea
 - `figures/`: compact charts regenerated from the recorded CSV results (not copies of the archived publication PNGs).
 - `verify_results.py`: checks split integrity and recomputes the published metrics from held-out predictions.
 
-Recorded benchmark identifier: `4735b6b79e206017ce2f12e2fc85169f7d06f2118c53d8b16f909012a0ac9a85`. The public notebook computes its own configuration fingerprint for new runs and resume files; it is not compatible with continuation archives from the original completed run. The published metrics retain their original identifier.
+Protocol fingerprint: `4735b6b79e206017ce2f12e2fc85169f7d06f2118c53d8b16f909012a0ac9a85`.
 
 ## Limitations
 
